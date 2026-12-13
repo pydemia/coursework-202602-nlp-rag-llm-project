@@ -1,0 +1,13 @@
+lightrag-hku==1.5.8
+onnxruntime==1.32.0
+tokenizers==0.23.3
+fastapi==0.166.0
+starlette==1.10.0
+uvicorn==0.56.0
+openai==3.66.0
+PyJWT==2.15.1
+python-multipart==0.0.34
+bcrypt==5.1.0
+aiofiles==25.1.0
+psutil==7.2.2
+pytz==2026.6
