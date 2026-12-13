@@ -4,6 +4,21 @@
 - 실행 순서 — 제출 ZIP 압축 해제 → 기존 데이터로 인덱스 구축 → 로컬 WebUI 확인
 - [사용방법 가이드](사용방법.md) — Windows PowerShell·Linux·WSL 실행 명령과 결과 확인 기준
 
+## 실행 스크립트
+
+| 스크립트 | 역할 |
+| --- | --- |
+| [set-venv.sh](set-venv.sh) | 루트 `.venv` 생성 또는 재사용 · LightRAG 의존성 설치 및 확인 |
+| [run-lightrag.sh](run-lightrag.sh) | 기존 데이터 ZIP으로 인덱스 구축 · 로컬 WebUI 실행 |
+| [run-data-collection.sh](run-data-collection.sh) | 수집처 선택 · 원본 제출 데이터와 분리된 폴더에 결과 저장 |
+
+- Linux·WSL 기본 실행
+
+```bash
+bash ./set-venv.sh
+bash ./run-lightrag.sh
+```
+
 ## 제출 데이터
 
 | 파일 | 내용 |
