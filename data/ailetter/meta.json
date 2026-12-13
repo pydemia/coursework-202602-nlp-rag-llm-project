@@ -1,0 +1,270 @@
+{
+  "source": "ailetter",
+  "started_at": "2026-12-05T09:21:59.052251+00:00",
+  "index_url": "https://ailetter.ai.kr/ko/jobs",
+  "user_agent": "coursework-job-collector/1.0 (public AI Letter jobs research)",
+  "pages": [
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fde",
+      "role": "fde",
+      "rows": 26,
+      "sha256": "d6cdf32e9a386126ad294b96183d6b5ce0c9fd0f45f3c9cd3a744073e9e0632f"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=agent",
+      "role": "agent",
+      "rows": 66,
+      "sha256": "540c4f60b49be4b73772fb425d79fca16c0ca60c01c558d841467b5a0255fc46"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=chatbot",
+      "role": "chatbot",
+      "rows": 3,
+      "sha256": "e941352e8c442bf9600b5da47251b533b27e3c98624656218f3ea75ce7fdce61"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=security",
+      "role": "security",
+      "rows": 12,
+      "sha256": "8f850df0d5fa7f14fc97f3d115efafa6c31929c26233a24a28f32277511a55a9"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=llm",
+      "role": "llm",
+      "rows": 21,
+      "sha256": "bb9789ce9bd937075139e60e5f752781d822559ee173ce61870dc3179d946c6e"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=research",
+      "role": "research",
+      "rows": 52,
+      "sha256": "6d67f8f974fe6e2369cb5dce2757bd50ffcd8e79c396b7c6a84922a73f4c9ab5"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=physical",
+      "role": "physical",
+      "rows": 29,
+      "sha256": "3ea65c2fe3ceef1c6046099f9b6fa06cbea223b5b2fc82c49735bebe5380cc63"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=vision",
+      "role": "vision",
+      "rows": 33,
+      "sha256": "9a3949e33f9bf0a514c02e4e96743ffe44c0ba05cae9be886b8c667365f38e78"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=pm",
+      "role": "pm",
+      "rows": 48,
+      "sha256": "376a2a93ed4d76603b5c880999b91efec80737435c87d7dfda3a752cd71710ef"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-builder",
+      "role": "product-builder",
+      "rows": 1,
+      "sha256": "297ddf5e1e93a589c7a0e7fd9578e948b4c567a8ba0bfb1ecc3481f5358fb036"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-engineer",
+      "role": "product-engineer",
+      "rows": 14,
+      "sha256": "30b6db49c6ee8628c5ad0974fca4f8dd6622a6dd3351b7b7d3a6074784b76330"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fullstack",
+      "role": "fullstack",
+      "rows": 41,
+      "sha256": "c4508d76ed4f795ca01557b1bbb1b3301fa48dfbbd0a016f4eb7625d6ca4bd99"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=builder",
+      "role": "builder",
+      "rows": 70,
+      "sha256": "95a86fddb34b0bade19e9ddbae3ae236158ea9111948269627d7f0e652dc64b0"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=ml",
+      "role": "ml",
+      "rows": 44,
+      "sha256": "8fa52479fcac233a19d0a6bcfbdba2403d524745f067a8a4cf11fb6d1524dc18"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=mlops",
+      "role": "mlops",
+      "rows": 15,
+      "sha256": "351a3d2b0cc0c905929b0c2d4441d6ec1cdf1065bafc3ae574ea5a6c7a80e20c"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fde&new=1",
+      "role": "fde",
+      "rows": 8,
+      "sha256": "c6edb39ecb6fa5055f65c8ecc12fa43944656a1fd05ac16c422ffaeee379aed5"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=agent&new=1",
+      "role": "agent",
+      "rows": 19,
+      "sha256": "a6cf2ca737472aa4fd897df2881c931c67e73459fe2ed6003b73ff0c0c01251c"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=chatbot&new=1",
+      "role": "chatbot",
+      "rows": 3,
+      "sha256": "2920e1d90041bebaf5fe8d62393686d15398118f15868c1a9d70500856c3f922"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=security&new=1",
+      "role": "security",
+      "rows": 2,
+      "sha256": "58a805581fd78e4797ece157616dca0c33efc460bbdb85c8b0b61c74b546b343"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=llm&new=1",
+      "role": "llm",
+      "rows": 8,
+      "sha256": "9b1acc29ec0496bd7f19606e0128f06441100c4a2d8247c8be777f54dd8053e3"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=research&new=1",
+      "role": "research",
+      "rows": 28,
+      "sha256": "62af15c3a547385d3c33aff1b3b9a9a8e6af20b338a10cbf1f3c4e36621d381c"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=physical&new=1",
+      "role": "physical",
+      "rows": 9,
+      "sha256": "def82efdebc01403e44dd666793c49e1cead02c9627e8525d75d784a98494446"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=vision&new=1",
+      "role": "vision",
+      "rows": 14,
+      "sha256": "eb84c68ce54688e67f58112f7bf37c7a6794b8e99c33255117840bbf47d9dcdb"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=pm&new=1",
+      "role": "pm",
+      "rows": 9,
+      "sha256": "dfd3001ccd00d31ce9610572d7a067457bf9f200f0b60cb4c9fa1120c107fa3a"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-builder&new=1",
+      "role": "product-builder",
+      "rows": 0,
+      "sha256": "9efc48410ed91d3a230031b580cf0203e45ead11a7b5b469b2d8878dfa5404aa"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-engineer&new=1",
+      "role": "product-engineer",
+      "rows": 6,
+      "sha256": "4645f3e3abbee84e7469cefb6d25c8917cb5011671771d0c63c373a5710f2af4"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fullstack&new=1",
+      "role": "fullstack",
+      "rows": 9,
+      "sha256": "7e6d0dd723684f410b9c96ab64d48726e5192ff460cbbb0554c891d136c9a1d4"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=builder&new=1",
+      "role": "builder",
+      "rows": 23,
+      "sha256": "d0423559e679a3751398bff6f389f683c6cc4c74f95c2fd11abc22282ad42102"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=ml&new=1",
+      "role": "ml",
+      "rows": 13,
+      "sha256": "e2538805ac05fa7d5057953b2ad2ef30c54d1af411ff7844ecb3ef0573df4efe"
+    },
+    {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=mlops&new=1",
+      "role": "mlops",
+      "rows": 3,
+      "sha256": "5f1cb57bc4b305feeb1ef3636a33cbae6e5161d69efaee91bfc282f11a4476c5"
+    }
+  ],
+  "failures": [],
+  "diagnostics": [
+    {
+      "kind": "empty_junior_role",
+      "role": "product-builder",
+      "reason": "Active public junior filter omits this role",
+      "source_page_url": "https://ailetter.ai.kr/ko/jobs?r=product-builder&new=1"
+    }
+  ],
+  "status": "complete",
+  "coverage": "Public listing HTML only; employer pages and full descriptions are not requested.",
+  "robots": {
+    "url": "https://ailetter.ai.kr/robots.txt",
+    "text": "User-Agent: *\nAllow: /\nDisallow: /subscribe\nDisallow: /api/\nDisallow: /ig/\nDisallow: /capture\n\nSitemap: https://ailetter.ai.kr/sitemap.xml\n"
+  },
+  "roles": {
+    "fde": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fde",
+      "label": "FDE(포워드 디플로이드 엔지니어)"
+    },
+    "agent": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=agent",
+      "label": "AI 에이전트 엔지니어"
+    },
+    "chatbot": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=chatbot",
+      "label": "챗봇·대화형 AI 개발자"
+    },
+    "security": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=security",
+      "label": "AI 보안·레드팀"
+    },
+    "llm": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=llm",
+      "label": "LLM 엔지니어"
+    },
+    "research": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=research",
+      "label": "AI 리서처"
+    },
+    "physical": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=physical",
+      "label": "피지컬 AI·로봇"
+    },
+    "vision": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=vision",
+      "label": "컴퓨터비전·멀티모달"
+    },
+    "pm": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=pm",
+      "label": "AI PM·서비스 기획"
+    },
+    "product-builder": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-builder",
+      "label": "프로덕트 빌더"
+    },
+    "product-engineer": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=product-engineer",
+      "label": "프로덕트 엔지니어"
+    },
+    "fullstack": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=fullstack",
+      "label": "풀스택 엔지니어"
+    },
+    "builder": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=builder",
+      "label": "AI 빌더·AI 엔지니어"
+    },
+    "ml": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=ml",
+      "label": "ML 엔지니어"
+    },
+    "mlops": {
+      "url": "https://ailetter.ai.kr/ko/jobs?r=mlops",
+      "label": "MLOps·AI 인프라"
+    }
+  },
+  "index_sha256": "002ec9576884833658c2ea3c60dbc9b0c819e4a7ea27dd2463cf6388497cbc2f",
+  "finished_at": "2026-12-05T09:22:45.858820+00:00",
+  "job_count": 474,
+  "full_text_count": 0,
+  "career_home_link_count": 122
+}

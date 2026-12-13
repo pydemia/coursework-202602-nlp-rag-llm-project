@@ -4,6 +4,10 @@ __pycache__/
 .env
 .env.*
 !.env.example
-/data/
-/nklcb-job-data.zip
+/data/nklcb/
+/data/lightrag/*
+!/data/lightrag/entities.csv
+/data/evaluation/comparison_500.jsonl
+/data/evaluation/skill_comparison_150.jsonl
+/outputs/
 /lightrag.log
